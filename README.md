@@ -1,7 +1,11 @@
-# VoiceGen Oui! (ROCm-VoxCPM2)
+# AI VoiceGacha
 
-[![Checks](https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/actions/workflows/checks.yml/badge.svg)](https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/actions/workflows/checks.yml)
-[![Release](https://img.shields.io/badge/release-v0.3.0-teal.svg)](https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/releases/tag/v0.3.0)
+[![Checks](https://github.com/cesarborgenkrans-gif/ai-voicegacha/actions/workflows/checks.yml/badge.svg)](https://github.com/cesarborgenkrans-gif/ai-voicegacha/actions/workflows/checks.yml)
+[![Release](https://img.shields.io/badge/release-v0.3.0-teal.svg)](https://github.com/cesarborgenkrans-gif/ai-voicegacha/releases/tag/v0.3.0)
+
+**Direct AI voices in plain words, roll a few takes, keep the best one.**
+
+Formerly **VoiceGen Oui!**, the name you'll still see inside the app.
 
 **ROCm-powered VoxCPM2 voice generation for Windows users who want to use their AMD GPU instead of falling back to CPU.**
 
@@ -16,22 +20,22 @@
       <h2>Listen</h2>
       <p>Download voice samples:</p>
       <p><strong>Tsuki Hoshi</strong><br>
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/sparklesnap-tsuki-hoshi-high-quality.mp4">Sample 1</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-reference-sample-02.mp4">Sample 2</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-reference-sample-03.mp4">Sample 3</a>
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/sparklesnap-tsuki-hoshi-high-quality.mp4">Sample 1</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-reference-sample-02.mp4">Sample 2</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-reference-sample-03.mp4">Sample 3</a>
       </p>
       <p><strong>Dark Priestess</strong><br>
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-01.mp4">Sample 1</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-02.mp4">Sample 2</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-03.mp4">Sample 3</a>
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-01.mp4">Sample 1</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-02.mp4">Sample 2</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-reference-sample-03.mp4">Sample 3</a>
       </p>
       <p><strong>Default (Japanese)</strong><br>
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-default-japanese-sample-01.mp4">Sample 1</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-default-japanese-sample-02.mp4">Sample 2</a>
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-default-japanese-sample-01.mp4">Sample 1</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-default-japanese-sample-02.mp4">Sample 2</a>
       </p>
       <p><strong>Dark Priestess (Japanese)</strong><br>
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-japanese-sample-01.mp4">Sample 1</a> ·
-        <a href="https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-japanese-sample-02.mp4">Sample 2</a>
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-japanese-sample-01.mp4">Sample 1</a> ·
+        <a href="https://github.com/cesarborgenkrans-gif/ai-voicegacha/raw/refs/heads/main/docs/assets/voicegen-oui-dark-priestess-japanese-sample-02.mp4">Sample 2</a>
       </p>
     </td>
   </tr>
@@ -148,7 +152,7 @@ If you use Windows with an AMD GPU and want to help make VoxCPM2 more usable thr
 - Send launcher, setup, or documentation fixes.
 - Report successful runs, partial runs, and useful failures.
 
-The most useful contribution is a hardware test report with your GPU, ROCm version, PyTorch ROCm result, VoxCPM2 result, and observed speed. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or [open a hardware report](https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2/issues/new?template=hardware-test.yml).
+The most useful contribution is a hardware test report with your GPU, ROCm version, PyTorch ROCm result, VoxCPM2 result, and observed speed. Start with [CONTRIBUTING.md](CONTRIBUTING.md) or [open a hardware report](https://github.com/cesarborgenkrans-gif/ai-voicegacha/issues/new?template=hardware-test.yml).
 
 VoiceGen Oui! will keep evolving, so please check back for new releases, GUI updates, more features, and fixes shaped by user feedback.
 
@@ -187,9 +191,9 @@ If my work with VoiceGen Oui! made this technology easier to approach and use, t
 ```bibtex
 @software{borgenkrans2026voicegenoui,
   author = {Borgenkrans, Cesar},
-  title  = {VoiceGen Oui!: A Windows and WSL2 ROCm Utility for VoxCPM2 on AMD GPUs},
+  title  = {AI VoiceGacha (formerly VoiceGen Oui!): A Windows and WSL2 ROCm Utility for VoxCPM2 on AMD GPUs},
   year   = {2026},
-  url    = {https://github.com/cesarborgenkrans-gif/VoiceGen-Oui-ROCm-VoxCPM2},
+  url    = {https://github.com/cesarborgenkrans-gif/ai-voicegacha},
   note   = {Computer software}
 }
 ```

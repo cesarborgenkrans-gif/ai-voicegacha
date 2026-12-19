@@ -54,7 +54,7 @@ SCANNABLE_EXTENSIONS = {
 # Explicit allow-list for benign documentation references
 BENIGN_ALLOWLIST = {
     r"$env:VOICEGEN_OUI_AI_ADDON_LOG = \"D:\path\to\ai_addon_events.json\"",
-    r"$env:VOICEGEN_OUI_APP_ROOT = \"D:\path\to\VoiceGen-Oui-ROCm-VoxCPM2\app\"",
+    r"$env:VOICEGEN_OUI_APP_ROOT = \"D:\path\to\ai-voicegacha\app\"",
     r"$env:VOXCPM_MODEL_PATH = \"D:\path\to\models\VoxCPM2\"",
     r"C:\Users\*username*\AppData\Local\VoiceGenOui",
 }

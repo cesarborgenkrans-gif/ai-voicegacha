@@ -181,7 +181,7 @@ $env:VOICEGEN_OUI_WSL_DISTRO = "Ubuntu-22.04"
 $env:VOICEGEN_OUI_WSL_USER = "root"
 $env:VOICEGEN_OUI_WSL_VENV = "/root/voxcpm-wsl-rocm72"
 $env:VOICEGEN_OUI_DATA_ROOT = "$env:LOCALAPPDATA\VoiceGenOui"
-$env:VOICEGEN_OUI_APP_ROOT = "D:\path\to\VoiceGen-Oui-ROCm-VoxCPM2\app"
+$env:VOICEGEN_OUI_APP_ROOT = "D:\path\to\ai-voicegacha\app"
 $env:VOXCPM_MODEL_PATH = "D:\path\to\models\VoxCPM2"
 ```
 

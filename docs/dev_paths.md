@@ -3,7 +3,7 @@
 VoiceGen Oui! keeps source code and mutable user data separate.
 
 ```text
-VoiceGen-Oui-ROCm-VoxCPM2/                 source checkout
+ai-voicegacha/                             source checkout
   app/                                     browser UI and backend source
   docs/                                    setup and public documentation
   models/                                  legacy local-model fallback, ignored by git
